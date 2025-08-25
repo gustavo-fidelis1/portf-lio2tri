@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Lexend", sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: #081b29;
+    color: #ededed;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100; /* Corrigido: era 100% (inválido) */
+}
+
+.navbar a {
+    font-size: 1.7rem;
+    color: #ededed; /* Corrigido: faltava ponto e vírgula */
+    font-weight: 500;
+    margin-left: 3.5rem;
+    transition: 0.4s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #00b0c7;
+}
+
+#menu-icon{
+    font-size: 3.6rem;
+    color: #ededed;
+    cursor: pointer;
+    display: none;
+
+}
+
+section{
+    min-height:100vh;
+    padding: 10rem 9% 2rem;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    background: url(capatecnico\ copy.png);
+    background-size: cover;
+    background-position: center;
+
+
+}
+
+.home-content{ 
+    max-width: 80rem;
+
+}
+
+.home-content h1{
+    font-size:5.6rem;
+    font-weight: 700;
+    line-height: 1.7;
+
+}
+
+.home-content .text-animated{
+    position: relative;
+    width: 40rem;
+
+}
+
+.home-content .text-animated h3{
+    font-size: 4.2rem;
+    font-weight: 1000;  
+    width: 1000px; 
+    color: transparent;
+    -webkit-text-stroke-width: .6px;
+    -webkit-text-stroke-color: #00b0c7;
+    
+}
+.home-content p{
+    font-size: 2.6rem;
+    margin: 2rem 0 4rem;
+}
+
+section.topo-do-site .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+}
+
+/* Imagem maior */
+.img-topo-img img {
+    width: 800px; /* Tamanho aumentado */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Texto */
+.txt-topo-site {
+    max-width: 550px; /* Pode ajustar conforme quiser */
+}
+
+.txt-topo-site h1 {
+    font-size: 4.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+}
+
+.txt-topo-site h1 span {
+    color: #00b0c7;
+}
+
+.txt-topo-site .subtitulo {
+    font-size: 2.8rem;
+    color: #00b0c7;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.topo-do-site p {
+    font-size: 1.8rem;
+    color: #ededed;
+    margin: 20px 0;
+}
+
+section.topo-do-site2 .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+}
+
+/* Imagem maior */
+.img-topo-img2 img {
+    width: 600px; /* Tamanho aumentado */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Texto */
+.txt-topo-site2 {
+    max-width: 550px; /* Pode ajustar conforme quiser */
+}
+
+.txt-topo-site2 h3 {
+    font-size: 4.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+}
+
+.txt-topo-site2 h3 span {
+    color: #00b0c7;
+}
+
+.txt-topo-site2 .subtitulo {
+    font-size: 2.8rem;
+    color: #00b0c7;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.topo-do-site2 p {
+    font-size: 1.8rem;
+    color: #ededed;
+    margin: 20px 0;
+}
+
+section.topo-do-site3 .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+}
+
+/* Imagem maior */
+.img-topo-img3 img {
+    width: 800px; /* Tamanho aumentado */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Texto */
+.txt-topo-site3 {
+    max-width: 550px; /* Pode ajustar conforme quiser */
+}
+
+.txt-topo-site3 h5 {
+    font-size: 4.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+}
+
+.txt-topo-site3 h5 span {
+    color: #00b0c7;
+}
+
+.txt-topo-site3 .subtitulo {
+    font-size: 2.8rem;
+    color: #00b0c7;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.topo-do-site3 p {
+    font-size: 1.8rem;
+    color: #ededed;
+    margin: 20px 0;
+}
+section.topo-do-site4 .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+}
+
+/* Imagem maior */
+.img-topo-img4 img {
+    width: 800px; /* Tamanho aumentado */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Texto */
+.txt-topo-site4 {
+    max-width: 550px; /* Pode ajustar conforme quiser */
+}
+
+.txt-topo-site4 h6 {
+    font-size: 4.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+}
+
+.txt-topo-site4 h6 span {
+    color: #00b0c7;
+}
+
+.txt-topo-site4 .subtitulo {
+    font-size: 2.8rem;
+    color: #00b0c7;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.topo-do-site4 p {
+    font-size: 1.8rem;
+    color: #ededed;
+    margin: 20px 0;
+}
+
+section.topo-do-site5 .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+}
+
+/* Imagem maior */
+.img-topo-img5 img {
+    width: 800px; /* Tamanho aumentado */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Texto */
+.txt-topo-site5 {
+    max-width: 550px; /* Pode ajustar conforme quiser */
+}
+
+.txt-topo-site5 h7 {
+    font-size: 4.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+}
+
+.txt-topo-site5 h7 span {
+    color: #00b0c7;
+}
+
+.txt-topo-site5 .subtitulo {
+    font-size: 2.8rem;
+    color: #00b0c7;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.topo-do-site5 p {
+    font-size: 1.8rem;
+    color: #ededed;
+    margin: 20px 0;
+}
+
+section.topo-do-site6 .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+}
+
+/* Imagem maior */
+.img-topo-img6 img {
+    width: 800px; /* Tamanho aumentado */
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Texto */
+.txt-topo-site6 {
+    max-width: 550px; /* Pode ajustar conforme quiser */
+}
+
+.txt-topo-site6 h8 {
+    font-size: 4.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+}
+
+.txt-topo-site6 h8 span {
+    color: #00b0c7;
+}
+
+.txt-topo-site6 .subtitulo {
+    font-size: 2.8rem;
+    color: #00b0c7;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.topo-do-site6 p {
+    font-size: 1.8rem;
+    color: #ededed;
+    margin: 20px 0;
+}
+section.topo-do-site100 .flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px; /* Menor distância entre imagem e texto */
+    flex-wrap: wrap;
+    text-align: center; 
+}
+
+
+
+/* Texto */
+.txt-topo-site100{
+    align-items: center;
+    text-align: center; /
+}
+
+.txt-topo-site100 h100 {
+    font-size: 8.2rem;
+    color: #ededed;
+    margin-bottom: 1rem;
+    text-align: center; 
+    align-items: center;
+}
+
+.txt-topo-site100 h100 span {
+    color: #00b0c7;
+    text-align: center; 
+    align-items: center;
+}
